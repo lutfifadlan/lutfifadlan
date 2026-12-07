@@ -129,14 +129,11 @@ I'm **Engineering Lead & AI Engineer** at **[nosc.ai](https://nosc.ai)**, where 
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lutfifadlan&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&bg_color=0F172A&title_color=0066FF&icon_color=38BDF8" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=lutfifadlan&hide_border=true&theme=tokyonight&background=0F172A&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=lutfifadlan&hide_border=true&theme=tokyonight&background=0F172A&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <a href="https://git-wrapped.com/2026/lutfifadlan">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=lutfifadlan&theme=0" alt="@lutfifadlan's GitHub Wrapped 2026" width="600" />
-  </a>
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribution history" />
 </p>
 
 <p align="center">
